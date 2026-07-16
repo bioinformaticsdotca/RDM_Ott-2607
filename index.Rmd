@@ -20,10 +20,6 @@ favicon: img/favicon.ico
 
 Welcome to the 2026 Preparing Life Science Data for AI Applications Canadian Bioinformatics Workshop webpage!  
 
-## Pre-work
-
-<!--[You can find your pre-work here.](LINK TO PREWORK)-->
-
 ## Class Photo
 
 Coming soon! 
