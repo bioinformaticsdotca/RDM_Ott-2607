@@ -4,8 +4,10 @@
 
 ## Lecture
 
-<!--<iframe width="640" height="360" src="YOUTUBE EMBED LINK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
--->
+By the end of this workshop, participants will learn practical approaches to:
 
-<!--<iframe src="GOOGLE SLIDES LINK/preview" width="640" height="480" allow="autoplay"></iframe>  
--->
+- Discover and access biological data from multiple sources 
+- Assess data quality and readiness for AI applications 
+- Prepare and curate AI-ready datasets for machine learning workflows 
+
+<iframe src="https://docs.google.com/presentation/d/1DeEKuedxXDd1SjqgmESRRA5muVwMAShT/preview" width="640" height="480" allow="autoplay"></iframe>

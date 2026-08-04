@@ -18,11 +18,9 @@ favicon: img/favicon.ico
 
 # Workshop Info
 
-Welcome to the 2026 Preparing Life Science Data for AI Applications Canadian Bioinformatics Workshop webpage!  
+Welcome to the 2026 Preparing Life Science Data for AI Applications Canadian Bioinformatics Workshop webpage! 
 
-## Class Photo
-
-Coming soon! 
+This session, held at the CBSN BE-STEMM 2026 conference, introduces participants to the key processes involved in identifying, evaluating, and preparing biological data for AI applications. Participants will learn practical approaches for transforming raw data into high-quality, AI-ready datasets that support machine learning, analytics, and data-driven decision-making.
 
 ## Schedule
 
